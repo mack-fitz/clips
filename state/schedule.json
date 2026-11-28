@@ -6430,6 +6430,22 @@
    },
    "status": "scheduled",
    "already_posted_proof": "@mackygolfs 2026-09-06 'any tips for this UP AND COMING golfer?' 21.8k views; last IG of footage = @moremackygolfs Oct 15 v3 re-edit (different bytes)"
+  },
+  {
+   "date": "2026-12-01",
+   "scheduled_mt": "18:09",
+   "slot": "evening",
+   "platform": "instagram",
+   "account_id": "6acc2885bac230e9d1133105",
+   "caption": "not sure what the takeaway here is",
+   "kind": "original (untouched, @moremackygolfs Nov 15 rule)",
+   "source": "golfclips/Video Sep 29 2026, 10 47 07 PM.mov",
+   "media_url": "https://raw.githubusercontent.com/mack-fitz/clips/744773e2d57d65ad248167512579144588ad156b/017_takeaway_orig.mov",
+   "zernio": {
+    "post": "6b0b2d88348c30efbb9e4cad"
+   },
+   "status": "scheduled",
+   "proof": "MG Oct 5 'not sure what the takeaway here is' 32.2k views (<100k); last IG Oct 5; never on @moremackygolfs"
   }
  ],
  "synced_from_zernio": "2026-11-25 12:39 MT",
@@ -8171,5 +8187,6 @@
  "notes_nov22": "Morning run Nov 22 (Sun): Dropbox re-listed, no new golf files, NO Week 5 golf folders (A/B IG run out after today; asked Mack). Shorts Wed Nov 25 added: 08:41 'guess they didn't have enough???? (i filmed this two weeks ago)' (6b02d5f3f2e81344204f9167, w3 A1 wipe cut 1.5 s) + 18:03 'a weaker loser would have just skipped this hole' (6b02d5f86a659d086bee8721, w3 A3 wipe cut 0.95 s), CRF17 from scratch/w3-relay originals, on scratch/w4-yt5@f2eb119 (keep until posted) -> 2/day thru Wed. Remaining W3 MG files not on YT: @nutrl (mention), lickin (suggestive), d*cking (100 s) -> skipped for YT. 0 approvals/notes, 0 failed, 13/13 healthy. Base Camp mackygolfs/mackthegolfer updated. MG W4 afternoon vs W3 midday reported to Mack. | Clip run Nov 22: Wed Nov 25 filled: X w3 B7 'this is a genuine question' 08:38 + w3 B2 'either be bad or slow' 17:43 (HEVC->H.264 CRF17, scratch/x-w3d@45ef906), TikTok W4 B4 09:06 (zupload 200, untouched), FB W4 A7 09:21 (Page video) + B4 18:34 (Page video), @moremackygolfs 17:47 'always going for the hero shot' = Golf Captions Video Oct 11 9 02 57 AM (1).mp4 untouched. TikTok only 1 that day: every Week 4 file is already on TikTok and no Week 5 folders. Base Camp golf+facebook rebuilt Nov 21-25. Targeted checks only (no full guard/sync). No mackyyaps week 4 folder (last mackyyaps post Sun Nov 22).",
  "notes_nov23": "Clip run Nov 23 (Mon): Week 5 golf folders appeared 16:58Z; a chat run ~10:20 MT registered 6+6 (no #4 files, no promos/thumbnail) and scheduled IG A/B Mon-Wed+Sat-Sun and TikTok/FB for those files (ids now in weekly_sources). #5 'check out turndogtribunal.com' (both) held: link in caption -> asked Mack. This run: mackyyaps week 4 11-23 all 7 days (IG+TikTok+FB Macky Yaps reel + X; ids in mackyyaps.json; X copies scratch/my-w4@4f48503c); X @mackygolfs Thu Nov 26 08:47 A1 (6b049666) + 17:38 B1 (6b049667) (scratch/x-w5a@0336060b); @moremackygolfs Thu Nov 26 18:33 'this ball is cursed. not me' = /golfclips/0cef0458...MOV untouched (pinned 8de691c5 queue/005_cursed-ball_orig.mov, 6b0495f5; proof MG Jul 31 21.6k <100k; last IG Oct 13). Not done: sync_schedule.py + whole-schedule guard (16-page Zernio dump), Base Camp rebuild.",
  "notes_nov24": "Clip run Nov 24 (Tue): 0 approvals/notes, 0 failed, 13/13 healthy; Dropbox re-listed: no new golf/promo/thumbnail files (Week 5 still 6+6; Video 4 Thu promos + caption + URL still missing), mackyyaps week 4 all scheduled. Added Fri Nov 27: X 08:41 W5 B2 + 17:29 W5 A2 (scratch/x-w5b@b098c46), @moremackygolfs 17:56 guess-my-handicap untouched. TikTok Fri has 1 (MG slot = held #5). Base Camp golf+facebook rebuilt Nov 24-30 from fresh pull. Not done: sync_schedule.py + whole-schedule guard, comp/shorty.",
- "notes_nov27": "Clip page run Nov 27: found Sun 11-29 @moremackygolfs 6b088a8b = same file as Nov 20 post 6afb5d6b (lock-it-in) -> swapped in place to 012_great-drive_orig (caption from its Nov 1 FB post). Added Mon 11-30 17:47 help-my-swing orig. Week 6 golf + mackyyaps week 5 folders still missing -> Mon Nov 30 IG A/B, TikTok/FB/X/Shorts and mackyyaps empty."
+ "notes_nov27": "Clip page run Nov 27: found Sun 11-29 @moremackygolfs 6b088a8b = same file as Nov 20 post 6afb5d6b (lock-it-in) -> swapped in place to 012_great-drive_orig (caption from its Nov 1 FB post). Added Mon 11-30 17:47 help-my-swing orig. Week 6 golf + mackyyaps week 5 folders still missing -> Mon Nov 30 IG A/B, TikTok/FB/X/Shorts and mackyyaps empty.",
+ "notes_nov28": "Clip page run Nov 28 (Sat): 0 approvals/notes, 0 failed, 13/13 healthy. Still NO Week 6 11-30 golf folders and NO mackyyaps week 5 folder -> Mon Nov 30 A/B IG, TikTok/FB/X/Shorts, mackyyaps empty (warned Mack). Added @moremackygolfs Tue 12-01 18:09 'not sure what the takeaway here is' (Sep 29 10 47 07 PM untouched, scratch/mm-dec1@744773e, 6b0b2d88)."
 }
