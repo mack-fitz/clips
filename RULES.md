@@ -122,7 +122,9 @@ commits. Don't copy rules into task prompts: prompts say "read RULES.md" so ther
 - **COVERS = FIRST FRAME (the shirt wipe) ON ALL THREE IG ACCOUNTS (Mack, Sun Nov 22):** @mackygolfs, @mackthegolfer and
   @moremackygolfs: send NO instagramThumbnail, so Instagram uses frame 1 (the wipe). This replaces the MTG "interesting frame"
   and "never the wipe" cover rules. Only exceptions: a special cover Mack gives for a specific post (e.g. launch-day #1 promo
-  thumbnail). The older cover lines below are HISTORY.
+  thumbnail; the KISS-COVER exception: Mack, Sun Nov 29: "on the one where ally and i kiss make the cover a frame of us
+  kissing instead of the shirt wipe" -> W6 MTG #6 "finally got one!" = kiss frame 10.4 s as instagramThumbnail, FB reel
+  thumbnail, TikTok videoCoverTimestampMs 10400; same as the W4 MG #5 one-off). The older cover lines below are HISTORY.
 - (HISTORY) **Covers (no text on either, Mack, Nov 6; A updated Nov 10):** A = the video's FIRST FRAME (Mack, Nov 10: "mackygolfs cover
   is supposed to be frame 1"): send NO instagramThumbnail so Instagram uses frame 1. B = an interesting-looking frame Claude
   picks (never the wipe; nothing suggestive). Exception: promo #1 on launch day still uses her special thumbnail (5b).
@@ -304,6 +306,29 @@ commits. Don't copy rules into task prompts: prompts say "read RULES.md" so ther
   FB MTG: #2 / #3 / #4. FB MG: #2 / #3 / #6.  Shorts MTG: #1 / #2 / #4. Shorts MG: #1 / #2 / #4.
   DROPPED (never back-fill): X MTG #2,#6,#7; X MG #2,#4,#7; TikTok MTG #6,#7; TikTok MG #7; FB MTG #6,#7;
   FB MG #4,#7; Shorts MTG #6,#7 (+#3 bikini); Shorts MG #7 (+#3,#6 bikini). MG #1 Short media = scratch/w5-fill@c2cc73b.
+- **Week 6 11-30 (scheduled Sun Nov 29 ~11pm-11:45pm MT chat run; ids + media in weekly_sources.json / trials.json):** folders
+  "week 6 11-30" (lowercase) created Nov 30 05:45Z. Prefixes "1 - ", "2- ", "5- " = posting order (stripped). ONLY 6 files
+  per account: #1 #2 #3 #5 #6 #7 - there is NO #4 in either folder, so THURSDAY DEC 3 IS EMPTY on every platform (nothing
+  invented; presumably Mack's Video 5 / YouTube Thursday - no Video 5 launch, URL, promo files or promo caption are known
+  yet: if she adds #4 files or promos, schedule them per 5b). No captions with links (no holds). Caption "5- really hate to
+  rub this in ur face " has a trailing space in the file name: trimmed. IG: MTG ~7:04-7:26am, MG ~3:36-4:13pm, all TRIAL
+  MANUAL {madeWithAi false, shareToFeed true}, her files untouched (wipe kept), cover frame 1 EXCEPT the kiss video:
+  **KISS COVER (Mack, Sun Nov 29 10:48pm): MTG #6 "6 - finally got one!" (id:etyjxrk_8sAAAAAAAAAFxg, Sat Dec 5 7:26am
+  6b0d12377a66e143e56dc3ff) = Mack + Ally kissing in the cart (7.6-13.6 s); cover = frame 10.4 s (1080x1920 JPG,
+  scratch/w6-media@de03340b:B_w6_B6_kiss_cover_10.4s.jpg) as instagramThumbnail, also FB reel thumbnail and TikTok
+  videoCoverTimestampMs 10400.** MG #6 "my girl" has Ally on camera but no kiss (frames checked at 1 fps): frame-1 cover.
+  TikTok/FB/X/Shorts = SAME DAY AS IG, day 1 = MTG #1 + MG #1 on Mon Nov 30 (Mack: "day 1 on tiktok, x, fb is both day ones
+  from the folders"): MTG copies ~8:37-10:12am, MG copies ~4:34-5:52pm. X = H.264 SDR (CRF17 encodes of the HEVC files and
+  of the two rotated 1920x1080 files A5/B7; her H.264 originals for A2/B2), all under 2:20. FB: A2/B2/B7 > 60 s = Page
+  video, rest reels; caption + " #golf". Shorts: wipe cut (A1 1.75 s, A2 1.1, A5 1.18, A6 1.45, A7 1.35, B2 1.05, B5 1.35,
+  B6 0.98, B7 0.75; B1 has no wipe = untouched), title = her caption. **Bikini (never Shorts, Mack Nov 29 "put neither
+  bikini video on shorts"): MG #3 + MTG #3 (blue bikini).** Wed Dec 2 Shorts replacements (unused on YouTube, frames
+  checked, wipe-cut files already on scratch/w5-yt@2397324): MTG slot 10:12am = MTG W5 #7 "wet or dry??"
+  (6b0d128db9b26eaa05967485); MG slot 5:38pm = MG W5 #7 "can 3 wood mack pull this hole off?" (6b0d1291b9b26eaa05967493).
+  Week 6 files checked against older weeks: MG #7 "this is a genuine question" is a DIFFERENT recording from MTG W3 "this is
+  a genuine question" (navy sweater vs striped shirt). GUARD script not run (posted_index stale since Nov 16); repeats
+  checked by Dropbox ids + frames instead. Media: originals zupload -> media.zernio.com; encodes scratch/w6-media@9ecdf13
+  and scratch/w6-media2@62ce900 (+ zupload for >95 MB). 60 posts (12 IG + 12 each TT/FB/X/Shorts), all read back Nov 30 06:42Z.
 - Video 3 "Can I Break 50 With Only a 7 Iron?" (Dropbox /Youtube/3. 7iron only/7iron final.mov). VIDEO URL (Mack, Nov 18
   00:00 MT): https://youtu.be/xZh03ZipvX4 . Launch Thu Nov 19 10:00am MT.
   PROMO CAPTION (Mack, Nov 19; she cut "my 7 iron is the club i trust most."): IG/TikTok = "i suck with my driver. so i played
@@ -410,7 +435,9 @@ commits. Don't copy rules into task prompts: prompts say "read RULES.md" so ther
   swimsuit in any frame = off Shorts. If unsure, leave it off. It still posts on IG/TikTok/FB/X as normal. Known bikini
   files: MG W4 "3- should i try again?" (id:etyjxrk_8sAAAAAAAAAGmQ), MG W5 "3. was this better or worse than normal?",
   MG W5 "6. does anyone know the science here" (frames checked Nov 25: blue bikini throughout), MTG W5 "3. should i try
-  again?". Nov 25 audit: every scheduled Short and every Short published Nov 11-25 was frame-checked (results in runlog).
+  again?", MG W6 "3 - but do you think i could do better?" (id:etyjxrk_8sAAAAAAAAAGzQ), MTG W6 "3 - like if i should try
+  another" (id:etyjxrk_8sAAAAAAAAAGzA) (both blue bikini throughout, Nov 30; Mack Nov 29: "put neither bikini video on
+  shorts"). Nov 25 audit: every scheduled Short and every Short published Nov 11-25 was frame-checked (results in runlog).
 - **NEWEST WEEK FIRST (Mack, Nov 15: "are tiktok/facebook/X/shorts not starting with this weeks stuff?"):** on TikTok,
   Facebook, X @mackygolfs and YouTube Shorts, the CURRENT week's folder videos (both accounts, number prefix stripped from
   captions) take the next open slots BEFORE any older original or leftover. Aim: each week's 14 videos are on every one of
