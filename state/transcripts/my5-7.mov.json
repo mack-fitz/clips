@@ -1,0 +1,160 @@
+{
+"source": "my5-7.mov",
+"duration": 14.0480625,
+"segments": [
+{
+"start": 0.0,
+"end": 9.14,
+"text": "Man, there's just something about being in someplace in the south and sitting on a rocking chair on the porch.",
+"words": [
+[
+0.0,
+0.88,
+" Man,"
+],
+[
+2.2,
+2.6,
+" there's"
+],
+[
+2.6,
+2.76,
+" just"
+],
+[
+2.76,
+3.22,
+" something"
+],
+[
+3.22,
+3.6,
+" about"
+],
+[
+3.6,
+3.96,
+" being"
+],
+[
+3.96,
+4.52,
+" in"
+],
+[
+4.52,
+5.2,
+" someplace"
+],
+[
+5.2,
+5.42,
+" in"
+],
+[
+5.42,
+5.56,
+" the"
+],
+[
+5.56,
+5.88,
+" south"
+],
+[
+5.88,
+7.14,
+" and"
+],
+[
+7.14,
+7.66,
+" sitting"
+],
+[
+7.66,
+7.9,
+" on"
+],
+[
+7.9,
+8.04,
+" a"
+],
+[
+8.04,
+8.24,
+" rocking"
+],
+[
+8.24,
+8.56,
+" chair"
+],
+[
+8.56,
+8.72,
+" on"
+],
+[
+8.72,
+8.82,
+" the"
+],
+[
+8.82,
+9.14,
+" porch."
+]
+]
+},
+{
+"start": 10.48,
+"end": 13.0,
+"text": "Like, life really doesn't get better than this.",
+"words": [
+[
+10.48,
+10.78,
+" Like,"
+],
+[
+11.1,
+11.5,
+" life"
+],
+[
+11.5,
+11.7,
+" really"
+],
+[
+11.7,
+12.02,
+" doesn't"
+],
+[
+12.02,
+12.18,
+" get"
+],
+[
+12.18,
+12.38,
+" better"
+],
+[
+12.38,
+12.64,
+" than"
+],
+[
+12.64,
+13.0,
+" this."
+]
+]
+}
+]
+}
