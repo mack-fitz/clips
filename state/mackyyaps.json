@@ -4,7 +4,7 @@
   "tiktok": "6ae39d18bd5929e9a3c9e4df",
   "x": "6ae3a172456a4216e1e0ed17"
  },
- "folder": "ns:3302941984//Mackyyaps/week 4 11-23 (newest Week folder; RULES 14)",
+ "folder": "ns:3302941984//Mackyyaps/week 5 11-30 (newest Week folder; RULES 14)",
  "rules": "1/day same video+caption+time on IG reel, TikTok, X; 5:00-6:30pm MT varied; silly flirty captions; never repeat a video or a re-take of the same bit (group)",
  "files": [
   {
@@ -199,17 +199,23 @@
   {
    "key": "my012",
    "dropbox_id": "id:etyjxrk_8sAAAAAAAAAF1Q",
-   "path": "/Mackyyaps/stash/5a292e2040bb4c6a90d08a999d9f1693.MP4",
+   "path": "/Mackyyaps/week 5 11-30/1 - sorry to bring out the gun without any warning.MP4",
    "size": 5685380,
    "sha256": null,
-   "duration": null,
+   "duration": 14.84,
    "dup_of_path": null,
    "group": "bruise-flex",
-   "status": "unused",
-   "zernio": {},
-   "caption": null,
-   "scheduled_mt": null,
-   "notes": ""
+   "status": "scheduled",
+   "zernio": {
+    "ig_tiktok_fb_x": "6b0d18786d0b4a316b16aa3c"
+   },
+   "caption": "sorry to bring out the gun without any warning",
+   "scheduled_mt": "2026-11-30 17:22",
+   "notes": " | Nov 30 chat run: week 5 11-30 #1, IG reel+TikTok+FB Macky Yaps reel (raw pinned 097a380f) + X same raw file (already H.264 SDR); transcript state/transcripts/my5-1.*.json checked vs registry: no repeat",
+   "old_path": "/Mackyyaps/stash/5a292e2040bb4c6a90d08a999d9f1693.MP4",
+   "week": "week 5 11-30",
+   "order": 1,
+   "relay": "scratch/my-w5:my5-1.MP4 (097a380f)"
   },
   {
    "key": "my013",
@@ -600,17 +606,23 @@
   {
    "key": "my037",
    "dropbox_id": "id:etyjxrk_8sAAAAAAAAAF0w",
-   "path": "/Mackyyaps/stash/8a7c9e299ef24c348611b0f828412a2f.MP4",
+   "path": "/Mackyyaps/week 5 11-30/2 - this is a genuine question.MP4",
    "size": 4127881,
    "sha256": null,
-   "duration": null,
+   "duration": 10.91,
    "dup_of_path": null,
    "group": "8a7c9e299ef24c348611b0f828412a2f.MP4",
-   "status": "unused",
-   "zernio": {},
-   "caption": null,
-   "scheduled_mt": null,
-   "notes": ""
+   "status": "scheduled",
+   "zernio": {
+    "ig_tiktok_fb_x": "6b0d187faed1e2be5ae79c9b"
+   },
+   "caption": "this is a genuine question",
+   "scheduled_mt": "2026-12-01 18:03",
+   "notes": " | Nov 30 chat run: week 5 11-30 #2, IG reel+TikTok+FB Macky Yaps reel (raw pinned 097a380f) + X same raw file (already H.264 SDR); transcript state/transcripts/my5-2.*.json checked vs registry: no repeat",
+   "old_path": "/Mackyyaps/stash/8a7c9e299ef24c348611b0f828412a2f.MP4",
+   "week": "week 5 11-30",
+   "order": 2,
+   "relay": "scratch/my-w5:my5-2.MP4 (097a380f)"
   },
   {
    "key": "my038",
@@ -821,17 +833,23 @@
   {
    "key": "my051",
    "dropbox_id": "id:etyjxrk_8sAAAAAAAAAF3g",
-   "path": "/Mackyyaps/stash/69b38cc6f93b4394b990992d06b4d999.MP4",
+   "path": "/Mackyyaps/week 5 11-30/3 - you're welcome.MP4",
    "size": 2376828,
    "sha256": null,
-   "duration": null,
+   "duration": 6.21,
    "dup_of_path": null,
    "group": "69b38cc6f93b4394b990992d06b4d999.MP4",
-   "status": "unused",
-   "zernio": {},
-   "caption": null,
-   "scheduled_mt": null,
-   "notes": ""
+   "status": "scheduled",
+   "zernio": {
+    "ig_tiktok_fb_x": "6b0d1883aed1e2be5ae79cbf"
+   },
+   "caption": "you're welcome",
+   "scheduled_mt": "2026-12-02 17:39",
+   "notes": " | Nov 30 chat run: week 5 11-30 #3, IG reel+TikTok+FB Macky Yaps reel (raw pinned 097a380f) + X same raw file (already H.264 SDR); transcript state/transcripts/my5-3.*.json checked vs registry: no repeat; NOTE near-silent audio (no speech, ~-49 dB room tone), she mouths along - flagged to Mack",
+   "old_path": "/Mackyyaps/stash/69b38cc6f93b4394b990992d06b4d999.MP4",
+   "week": "week 5 11-30",
+   "order": 3,
+   "relay": "scratch/my-w5:my5-3.MP4 (097a380f)"
   },
   {
    "key": "my052",
@@ -986,17 +1004,23 @@
   {
    "key": "my061",
    "dropbox_id": "id:etyjxrk_8sAAAAAAAAAF7A",
-   "path": "/Mackyyaps/stash/246504dea70f4c30b18bf0f9e8739542.MP4",
+   "path": "/Mackyyaps/week 5 11-30/5 - jimmy neutron lookin ass.MP4",
    "size": 9271038,
    "sha256": null,
-   "duration": null,
+   "duration": 24.29,
    "dup_of_path": null,
    "group": "246504dea70f4c30b18bf0f9e8739542.MP4",
-   "status": "unused",
-   "zernio": {},
-   "caption": null,
-   "scheduled_mt": null,
-   "notes": ""
+   "status": "scheduled",
+   "zernio": {
+    "ig_tiktok_fb_x": "6b0d188c6d0b4a316b16aa97"
+   },
+   "caption": "jimmy neutron lookin ass",
+   "scheduled_mt": "2026-12-04 18:16",
+   "notes": " | Nov 30 chat run: week 5 11-30 #5, IG reel+TikTok+FB Macky Yaps reel (raw pinned 097a380f) + X same raw file (already H.264 SDR); transcript state/transcripts/my5-5.*.json checked vs registry: no repeat",
+   "old_path": "/Mackyyaps/stash/246504dea70f4c30b18bf0f9e8739542.MP4",
+   "week": "week 5 11-30",
+   "order": 5,
+   "relay": "scratch/my-w5:my5-5.MP4 (097a380f)"
   },
   {
    "key": "my062",
@@ -1207,17 +1231,23 @@
   {
    "key": "my075",
    "dropbox_id": "id:etyjxrk_8sAAAAAAAAAF5g",
-   "path": "/Mackyyaps/stash/435dca17a6ef46d9b3d591ad2a134b16.MP4",
+   "path": "/Mackyyaps/week 5 11-30/4 - do you think water is wet.MP4",
    "size": 4341442,
    "sha256": null,
-   "duration": null,
+   "duration": 11.53,
    "dup_of_path": null,
    "group": "windy-cruise",
-   "status": "unused",
-   "zernio": {},
-   "caption": null,
-   "scheduled_mt": null,
-   "notes": "raw pinned scratch/my-b3 39e9ce4 (same file IG/TikTok/X); windy-cruise group (my041 sibling stays unused) | Nov 7 reconcile: not in Week 2 11-9 folder -> Zernio post 6aea3695b49a2b3417508542 deleted (IG/TikTok/X), back to unused"
+   "status": "scheduled",
+   "zernio": {
+    "ig_tiktok_fb_x": "6b0d18875dbbe6226228f239"
+   },
+   "caption": "do you think water is wet",
+   "scheduled_mt": "2026-12-03 17:11",
+   "notes": "raw pinned scratch/my-b3 39e9ce4 (same file IG/TikTok/X); windy-cruise group (my041 sibling stays unused) | Nov 7 reconcile: not in Week 2 11-9 folder -> Zernio post 6aea3695b49a2b3417508542 deleted (IG/TikTok/X), back to unused | Nov 30 chat run: week 5 11-30 #4, IG reel+TikTok+FB Macky Yaps reel (raw pinned 097a380f) + X same raw file (already H.264 SDR); transcript state/transcripts/my5-4.*.json checked vs registry: no repeat",
+   "old_path": "/Mackyyaps/stash/435dca17a6ef46d9b3d591ad2a134b16.MP4",
+   "week": "week 5 11-30",
+   "order": 4,
+   "relay": "scratch/my-w5:my5-4.MP4 (097a380f)"
   },
   {
    "key": "my076",
@@ -1603,6 +1633,42 @@
    "relay": "scratch/my-w4:my4-7.mov (ed8d1224)",
    "caption": "has anyone ever told you this?",
    "scheduled_mt": "2026-11-29 17:54"
+  },
+  {
+   "key": "my097",
+   "dropbox_id": "id:etyjxrk_8sAAAAAAAAAG_w",
+   "group": "w5-6-apple-juggling",
+   "status": "scheduled",
+   "zernio": {
+    "ig_tiktok_fb_x": "6b0d18915dbbe6226228f285"
+   },
+   "notes": "new file | Nov 30 chat run: week 5 11-30 #6, IG reel+TikTok+FB Macky Yaps reel (raw pinned 097a380f) + X H.264 SDR CRF17 copy scratch/my-w5:x_my5-6.mp4 (097a380f; source HEVC); transcript state/transcripts/my5-6.*.json checked vs registry: no repeat; separate recording from rocks-juggling IMG_0515 (posted Nov 14) -> own video per Nov 26 rule",
+   "path": "/Mackyyaps/week 5 11-30/6 - should i keep juggling yes or no.mov",
+   "week": "week 5 11-30",
+   "order": 6,
+   "caption": "should i keep juggling yes or no",
+   "scheduled_mt": "2026-12-05 17:48",
+   "duration": 15.49,
+   "relay": "scratch/my-w5:my5-6.mov (097a380f)",
+   "x_copy": "scratch/my-w5:x_my5-6.mp4"
+  },
+  {
+   "key": "my098",
+   "dropbox_id": "id:etyjxrk_8sAAAAAAAAAGig",
+   "group": "w5-7-porch-sweet-tea",
+   "status": "scheduled",
+   "zernio": {
+    "ig_tiktok_fb_x": "6b0d18966d0b4a316b16aad2"
+   },
+   "notes": "new file | Nov 30 chat run: week 5 11-30 #7, IG reel+TikTok+FB Macky Yaps reel (raw pinned 097a380f) + X H.264 SDR CRF17 copy scratch/my-w5:x_my5-7.mp4 (097a380f; source HEVC); transcript state/transcripts/my5-7.*.json checked vs registry: no repeat",
+   "path": "/Mackyyaps/week 5 11-30/7 - i wish i liked sweet tea though .mov",
+   "week": "week 5 11-30",
+   "order": 7,
+   "caption": "i wish i liked sweet tea though",
+   "scheduled_mt": "2026-12-06 17:27",
+   "duration": 14.17,
+   "relay": "scratch/my-w5:my5-7.mov (097a380f)",
+   "x_copy": "scratch/my-w5:x_my5-7.mp4"
   }
  ],
  "reconciled_nov9": "2026-11-07 clip page run: done"
