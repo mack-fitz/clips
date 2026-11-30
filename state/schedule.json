@@ -6463,6 +6463,21 @@
    "status": "scheduled",
    "proof": "MG Sep 14 'your turn!!!!!' (not in 100k list); last IG = moremacky Oct 14 v2 re-edit (different bytes, 49 d); never untouched on moremacky; caption = its Nov 3 FB caption minus #golf; targeted check (no full guard dump)",
    "added_by": "clip run Nov 29"
+  },
+  {
+   "date": "2026-12-03",
+   "scheduled_mt": "18:14",
+   "slot": "evening",
+   "platform": "instagram",
+   "account_id": "6acc2885bac230e9d1133105",
+   "caption": "who put those rocks there",
+   "kind": "original (untouched, @moremackygolfs Nov 15 rule)",
+   "source": "golfclips/IMG_6391.MP4 (007_ugly-bounce_orig)",
+   "media_url": "https://raw.githubusercontent.com/mack-fitz/clips/a79a4f70d6b0968be9e6634d2f710c9083001687/queue/007_ugly-bounce_orig.mp4",
+   "zernio": "6b0dd00d6add442cedcd4e33",
+   "status": "scheduled",
+   "added_by": "clip page run 2026-11-30",
+   "check": "eligibility snapshot #37 (proof MG Sep 18, last IG Oct 25 moremacky re-edit 034 = different bytes); not in 100k_originals; orig never on moremacky"
   }
  ],
  "synced_from_zernio": "2026-11-25 12:39 MT",
@@ -8347,5 +8362,6 @@
  "notes_nov24": "Clip run Nov 24 (Tue): 0 approvals/notes, 0 failed, 13/13 healthy; Dropbox re-listed: no new golf/promo/thumbnail files (Week 5 still 6+6; Video 4 Thu promos + caption + URL still missing), mackyyaps week 4 all scheduled. Added Fri Nov 27: X 08:41 W5 B2 + 17:29 W5 A2 (scratch/x-w5b@b098c46), @moremackygolfs 17:56 guess-my-handicap untouched. TikTok Fri has 1 (MG slot = held #5). Base Camp golf+facebook rebuilt Nov 24-30 from fresh pull. Not done: sync_schedule.py + whole-schedule guard, comp/shorty.",
  "notes_nov27": "Clip page run Nov 27: found Sun 11-29 @moremackygolfs 6b088a8b = same file as Nov 20 post 6afb5d6b (lock-it-in) -> swapped in place to 012_great-drive_orig (caption from its Nov 1 FB post). Added Mon 11-30 17:47 help-my-swing orig. Week 6 golf + mackyyaps week 5 folders still missing -> Mon Nov 30 IG A/B, TikTok/FB/X/Shorts and mackyyaps empty.",
  "notes_nov28": "Clip page run Nov 28 (Sat): 0 approvals/notes, 0 failed, 13/13 healthy. Still NO Week 6 11-30 golf folders and NO mackyyaps week 5 folder -> Mon Nov 30 A/B IG, TikTok/FB/X/Shorts, mackyyaps empty (warned Mack). Added @moremackygolfs Tue 12-01 18:09 'not sure what the takeaway here is' (Sep 29 10 47 07 PM untouched, scratch/mm-dec1@744773e, 6b0b2d88).",
- "notes_nov29": "Clip page run Nov 29 (Sun): 0 approvals/notes (2 shorties undecided), 0 failed, 13/13 healthy. Still NO Week 6 11-30 golf folders and NO mackyyaps week 5 folder -> Mon Nov 30 on A/B IG, TikTok/FB/X/Shorts and mackyyaps empty (warned Mack again). Added @moremackygolfs Wed 12-02 17:38 one-swing orig (6b0c7d58). Base Camp golf+facebook rebuilt from Zernio pull. Skipped: shorty/comp (W5 relays B1/B2 are cart talk, no shot; no transcription tool), whole-schedule guard + sync_schedule.py."
+ "notes_nov29": "Clip page run Nov 29 (Sun): 0 approvals/notes (2 shorties undecided), 0 failed, 13/13 healthy. Still NO Week 6 11-30 golf folders and NO mackyyaps week 5 folder -> Mon Nov 30 on A/B IG, TikTok/FB/X/Shorts and mackyyaps empty (warned Mack again). Added @moremackygolfs Wed 12-02 17:38 one-swing orig (6b0c7d58). Base Camp golf+facebook rebuilt from Zernio pull. Skipped: shorty/comp (W5 relays B1/B2 are cart talk, no shot; no transcription tool), whole-schedule guard + sync_schedule.py.",
+ "notes_nov30": "Clip page run Nov 30 (Mon): 0 approvals/notes, 0 failed, 13/13 healthy. Week 6 golf (60 posts) + mackyyaps week 5 11-30 (7 days x 4 platforms) already scheduled by the Nov 29-30 chat runs; Dropbox re-listed, no new golf/mackyyaps folders. Thu Dec 3 golf empty everywhere (no #4 / Video 5 info). Added @moremackygolfs Thu 12-03 18:14 'who put those rocks there' (007_ugly-bounce_orig = IMG_6391 untouched, 6b0dd00d). Noted: Nov 21 moremacky 'hi i'm mack' used Oct 11 9 02 57 AM.mp4 which is in 100k_originals (115k) - already published, flag only. Skipped: comp/shorty, whole-schedule guard, sync_schedule.py, Base Camp."
 }
