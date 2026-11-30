@@ -1,0 +1,23 @@
+{
+ "pieces": [
+  {
+   "src": "clips/db_p0.mp4",
+   "in": 0.0,
+   "out": 3.05,
+   "title": "low"
+  },
+  {
+   "src": "clips/db_f2.mp4",
+   "in": 0.55,
+   "out": 11.51,
+   "title": "none"
+  },
+  {
+   "src": "clips/db_g.mp4",
+   "in": 0.1,
+   "out": 16.7,
+   "title": "none"
+  }
+ ],
+ "endcard": "/tmp/claude-0/-home-claude/1d9eeb67-4425-509b-9799-b9746fe458c6/scratchpad/dbthumb/thumb_A_9x16.jpg"
+}

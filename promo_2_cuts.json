@@ -1,0 +1,35 @@
+{
+ "pieces": [
+  {
+   "src": "clips/db_p0.mp4",
+   "in": 0.0,
+   "out": 3.05,
+   "title": "low"
+  },
+  {
+   "src": "clips/db_c.mp4",
+   "in": 2.0,
+   "out": 3.9,
+   "title": "none"
+  },
+  {
+   "src": "clips/db_d.mp4",
+   "in": 0.3,
+   "out": 17.5,
+   "title": "none"
+  },
+  {
+   "src": "clips/db_e1.mp4",
+   "in": 0.0,
+   "out": 4.08,
+   "title": "none"
+  },
+  {
+   "src": "clips/db_e2.mp4",
+   "in": 0.3,
+   "out": 9.42,
+   "title": "none"
+  }
+ ],
+ "endcard": "/tmp/claude-0/-home-claude/1d9eeb67-4425-509b-9799-b9746fe458c6/scratchpad/dbthumb/thumb_A_9x16.jpg"
+}
