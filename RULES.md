@@ -329,6 +329,21 @@ commits. Don't copy rules into task prompts: prompts say "read RULES.md" so ther
   a genuine question" (navy sweater vs striped shirt). GUARD script not run (posted_index stale since Nov 16); repeats
   checked by Dropbox ids + frames instead. Media: originals zupload -> media.zernio.com; encodes scratch/w6-media@9ecdf13
   and scratch/w6-media2@62ce900 (+ zupload for >95 MB). 60 posts (12 IG + 12 each TT/FB/X/Shorts), all read back Nov 30 06:42Z.
+- **Video 5 "double bogey golf" — PROMO DRAFTS ONLY, PENDING (cut Nov 30; nothing posted or scheduled; no caption, URL,
+  launch date or account split from Mack yet).** Source: /Youtube/5. double bogey golf/finished double bogey.mp4
+  (id:4YNmOZ1SMOYAAAAAAAEHNQ, 2560x1440 30fps, 25:02). Six drafts (Mack asked for 6), each opens on her premise line
+  "The goal today is just double bogey golf." (0:00-0:03, car, no shirt wipe) with a small DOUBLE (white) BOGEY (pink)
+  GOLF line over her jacket on that piece only, and ends on the 2.5 s end card = thumb_A_9x16 (lime stripes; Mack hasn't
+  picked A vs B). H.264 High 1080x1920 30fps CRF17, AAC 256k 48 kHz, faststart. Files: branch scratch/promo-doublebogey
+  (promo_1..6.mp4 + per-reel cut json). Themes: 1 one-inch "humiliating" shot + Mister Tropicana; 2 therapist / sports
+  psychologist / pickleball; 3 "history of hitting men" + witness protection; 4 self-roast ending "I'm such a good golfer";
+  5 starter + slow-group rant ending "who cares, I'm having fun"; 6 "I'm having a good time" + lag master.
+  The finished video has a running score bar top-right (PAR/HOLE/MACK +N) after most shots = spoiler: crop below it
+  (promo.yml segment "top": 250) or keep the crop off the right side; scan every frame for it. Also never use hole
+  totals ("a nine is terrible", "still got an eight") or 9:38-10:15 ("already exceeded double bogey", "+18"), "first
+  double of the day", or anything from the last hole on: they give away the goal. Her note's clip files (IMG_8581
+  walking stick, 8591, 8593, "1104(1)") are not in Dropbox (searched Nov 30); 8591/8593 moments exist in the video
+  (11:50-12:01, 12:47-13:08) and were used from there. Walking stick + 1104(1) not used. Transcripts: state/transcripts/db5_promo_N.mp4.json.
 - Video 3 "Can I Break 50 With Only a 7 Iron?" (Dropbox /Youtube/3. 7iron only/7iron final.mov). VIDEO URL (Mack, Nov 18
   00:00 MT): https://youtu.be/xZh03ZipvX4 . Launch Thu Nov 19 10:00am MT.
   PROMO CAPTION (Mack, Nov 19; she cut "my 7 iron is the club i trust most."): IG/TikTok = "i suck with my driver. so i played
