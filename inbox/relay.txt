@@ -1,5 +1,0 @@
-#delete scratch/promo-db-analyze
-#delete scratch/promo-db-cut
-#delete scratch/promo-db-cut2
-#delete scratch/promo-db-cut3
-#delete scratch/db5-tr
