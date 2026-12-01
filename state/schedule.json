@@ -6478,6 +6478,21 @@
    "status": "scheduled",
    "added_by": "clip page run 2026-11-30",
    "check": "eligibility snapshot #37 (proof MG Sep 18, last IG Oct 25 moremacky re-edit 034 = different bytes); not in 100k_originals; orig never on moremacky"
+  },
+  {
+   "date": "2026-12-04",
+   "scheduled_mt": "17:43",
+   "slot": "evening",
+   "platform": "instagram",
+   "account_id": "6acc2885bac230e9d1133105",
+   "caption": "perfect drive. then the rest of the hole happened",
+   "kind": "original (untouched, @moremackygolfs Nov 15 rule)",
+   "source": "/Golf Captions/Video Oct 12 2026, 7 19 40 AM.mov (87.8 s, sha256 1b8857ed..., H.264 1080x1920)",
+   "media_url": "https://media.zernio.com/media/1796153512253_b988c553e438b00c_mm_dec4_perfect-drive_orig.mov",
+   "zernio": "6b0f21bf63d33f480adc2f4d",
+   "status": "scheduled",
+   "added_by": "clip page run 2026-12-01",
+   "check": "eligibility snapshot (proof MTG Oct 7 'perfect drive. then the rest of the hole happened'; last IG = moremacky Oct 17 re-edit, different bytes, 48 d); not in 100k_originals; untouched orig never on moremacky; zupload scratch/mm-dec4@5f69458; targeted check (no full guard dump)"
   }
  ],
  "synced_from_zernio": "2026-11-25 12:39 MT",
@@ -8363,5 +8378,6 @@
  "notes_nov27": "Clip page run Nov 27: found Sun 11-29 @moremackygolfs 6b088a8b = same file as Nov 20 post 6afb5d6b (lock-it-in) -> swapped in place to 012_great-drive_orig (caption from its Nov 1 FB post). Added Mon 11-30 17:47 help-my-swing orig. Week 6 golf + mackyyaps week 5 folders still missing -> Mon Nov 30 IG A/B, TikTok/FB/X/Shorts and mackyyaps empty.",
  "notes_nov28": "Clip page run Nov 28 (Sat): 0 approvals/notes, 0 failed, 13/13 healthy. Still NO Week 6 11-30 golf folders and NO mackyyaps week 5 folder -> Mon Nov 30 A/B IG, TikTok/FB/X/Shorts, mackyyaps empty (warned Mack). Added @moremackygolfs Tue 12-01 18:09 'not sure what the takeaway here is' (Sep 29 10 47 07 PM untouched, scratch/mm-dec1@744773e, 6b0b2d88).",
  "notes_nov29": "Clip page run Nov 29 (Sun): 0 approvals/notes (2 shorties undecided), 0 failed, 13/13 healthy. Still NO Week 6 11-30 golf folders and NO mackyyaps week 5 folder -> Mon Nov 30 on A/B IG, TikTok/FB/X/Shorts and mackyyaps empty (warned Mack again). Added @moremackygolfs Wed 12-02 17:38 one-swing orig (6b0c7d58). Base Camp golf+facebook rebuilt from Zernio pull. Skipped: shorty/comp (W5 relays B1/B2 are cart talk, no shot; no transcription tool), whole-schedule guard + sync_schedule.py.",
- "notes_nov30": "Clip page run Nov 30 (Mon): 0 approvals/notes, 0 failed, 13/13 healthy. Week 6 golf (60 posts) + mackyyaps week 5 11-30 (7 days x 4 platforms) already scheduled by the Nov 29-30 chat runs; Dropbox re-listed, no new golf/mackyyaps folders. Thu Dec 3 golf empty everywhere (no #4 / Video 5 info). Added @moremackygolfs Thu 12-03 18:14 'who put those rocks there' (007_ugly-bounce_orig = IMG_6391 untouched, 6b0dd00d). Noted: Nov 21 moremacky 'hi i'm mack' used Oct 11 9 02 57 AM.mp4 which is in 100k_originals (115k) - already published, flag only. Skipped: comp/shorty, whole-schedule guard, sync_schedule.py, Base Camp."
+ "notes_nov30": "Clip page run Nov 30 (Mon): 0 approvals/notes, 0 failed, 13/13 healthy. Week 6 golf (60 posts) + mackyyaps week 5 11-30 (7 days x 4 platforms) already scheduled by the Nov 29-30 chat runs; Dropbox re-listed, no new golf/mackyyaps folders. Thu Dec 3 golf empty everywhere (no #4 / Video 5 info). Added @moremackygolfs Thu 12-03 18:14 'who put those rocks there' (007_ugly-bounce_orig = IMG_6391 untouched, 6b0dd00d). Noted: Nov 21 moremacky 'hi i'm mack' used Oct 11 9 02 57 AM.mp4 which is in 100k_originals (115k) - already published, flag only. Skipped: comp/shorty, whole-schedule guard, sync_schedule.py, Base Camp.",
+ "notes_dec1": "Clip page run Dec 1 (Tue): 0 approvals/notes, 0 failed, 13/13 healthy; Dropbox re-listed (golf + mackyyaps): no new files/folders; W6 still no #4/promos (Thu Dec 3 golf empty); TikTok/FB/X/Shorts/mackyyaps all scheduled thru Sun Dec 6. Added @moremackygolfs Fri 12-04 17:43 'perfect drive. then the rest of the hole happened' (6b0f21bf). New shorty perfect-drive on Reviewer (scratch/mg-pending-dec1@d57f3fb). Base Camp golf+facebook rebuilt Dec 1-6. Skipped: sync_schedule.py + whole-schedule guard (posted_index stale)."
 }
