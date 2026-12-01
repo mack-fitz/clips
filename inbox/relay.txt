@@ -1,0 +1,16 @@
+#delete scratch/heyymackyy-reels-1104
+#delete scratch/heyymackyy-reels-1108
+#delete scratch/heyymackyy-reels-1108b
+#delete scratch/heyymackyy-reels-1109
+#delete scratch/heyymackyy-reels-1110
+#delete scratch/heyymackyy-reels-1111
+#delete scratch/heyymackyy-reels-1114
+#delete scratch/heyymackyy-reels-1115
+#delete scratch/heyymackyy-reels-1117
+#delete scratch/heyymackyy-reels-1118
+#delete scratch/heyymackyy-reels-1119
+#delete scratch/heyymackyy-reels-1121
+#delete scratch/heyymackyy-reels-1122
+#delete scratch/heyymackyy-reels-1123
+#delete scratch/heyymackyy-reels-1124
+#delete scratch/heyymackyy-videos-1115
