@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-27 (Zernio analytics from 2025-11-28, sort views, pages 1-2; threshold views > 100,000; golf accounts)",
+ "generated": "2026-11-27 (Zernio analytics from 2025-11-28, sort views, pages 1-2; threshold views > 100,000; golf accounts); 2026-12-03 added W6 'like if i should try another' (FB 107k). FB 'should i try again? #golf' (203k, Nov 28) is the same original as the already-copied MTG 'should i try again?'",
  "folder": "/Golf/100k+ originals",
  "rule": "Copies only (never move/rename/delete). One copy per original file; if an original hit 100k on several posts/platforms the name uses the highest view count and lists all platforms. Separately filmed takes are different originals. Weekly-folder originals saved without an extension were copied with .mov (their Zernio relays were .mov). Skip any source_dropbox_id already listed here.",
- "copied_count": 26,
+ "copied_count": 27,
  "copied": [
   {
    "zernio_post_ids": [
@@ -503,6 +503,25 @@
    "copy_name": "100k - FB macky.golfs - eagle was right there. what went wrong.MP4",
    "copy_path": "/Golf/100k+ originals/100k - FB macky.golfs - eagle was right there. what went wrong.MP4",
    "copy_dropbox_id": "id:etyjxrk_8sAAAAAAAAAHHQ"
+  },
+  {
+   "zernio_post_ids": [
+    "6b0d1276b9b26eaa059673eb"
+   ],
+   "platforms": [
+    "FB macky.golfs"
+   ],
+   "caption": "like if i should try another #golf",
+   "views_at_copy": 106660,
+   "views_each": {
+    "6b0d1276b9b26eaa059673eb": 106660
+   },
+   "source_dropbox_id": "id:etyjxrk_8sAAAAAAAAAGzA",
+   "source_path": "/Golf/for claude/mackthegolfer/week 6 11-30/3 - like if i should try another.mov",
+   "match": "weekly folder file posted as MTG W6 #3; same-day FB copy",
+   "copy_name": "107k - FB macky.golfs - like if i should try another.mov",
+   "copy_path": "/Golf/100k+ originals/107k - FB macky.golfs - like if i should try another.mov",
+   "copy_dropbox_id": "id:etyjxrk_8sAAAAAAAAAHgQ"
   }
  ],
  "unmatched": [
