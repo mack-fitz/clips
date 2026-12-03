@@ -1,2 +1,0 @@
-#delete scratch/v5mg
-#delete scratch/v5promo
