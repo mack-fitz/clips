@@ -179,6 +179,7 @@ commits. Don't copy rules into task prompts: prompts say "read RULES.md" so ther
   (one CRF-17 encode) before scheduling; nothing goes to YouTube untouched. Nothing suggestive in title/description, never any link or mention of OnlyFans or
   other accounts. Same file never twice on YouTube.
 - **Weekly YouTube video = Thursdays, live 10:00am MT.** Promo Shorts are IN ADDITION to the regular daily Short.
+- **SUPERSEDED Dec 3 — promos now = ONE concept each, short and simple, no stitched bits (see Video 5 launch note).**
 - **Promos Claude CUTS (Mack, Nov 6: "make them fast and funny. and like 20-40 seconds"; "playing the hole full out wasn't
   good for a reel"):** fast, funny MONTAGES, 20–40 s, quick cuts of about 1–4 s (bad shots, reactions, punchlines, scorecard
   misery), a hook in the first 1–2 s (her best line/reaction, cold open), ending UNRESOLVED (cut right before a payoff, or on a
@@ -329,8 +330,22 @@ commits. Don't copy rules into task prompts: prompts say "read RULES.md" so ther
   a genuine question" (navy sweater vs striped shirt). GUARD script not run (posted_index stale since Nov 16); repeats
   checked by Dropbox ids + frames instead. Media: originals zupload -> media.zernio.com; encodes scratch/w6-media@9ecdf13
   and scratch/w6-media2@62ce900 (+ zupload for >95 MB). 60 posts (12 IG + 12 each TT/FB/X/Shorts), all read back Nov 30 06:42Z.
-- **Video 5 "double bogey golf" — PROMO DRAFTS ONLY, PENDING (cut Nov 30; nothing posted or scheduled; no caption, URL,
-  launch date or account split from Mack yet).** Source: /Youtube/5. double bogey golf/finished double bogey.mp4
+- **Video 5 LAUNCH (Mack, Dec 3 1:09-1:12am MT): "The Goal is Just Double Bogey Golf. How Hard Can it Be?"
+  https://youtu.be/6TpmiZmaghc, public Thu Dec 3 10:00am MT (Mack does it). Thumbnail = A (green/pink). Promo caption
+  (Mack OK'd): "the goal is just double bogey golf. how hard can it be? New youtube video OUT NOW. Link in bio" (IG/TikTok);
+  FB/X/Shorts swap "Link in bio" for "\nhttps://youtu.be/6TpmiZmaghc", no hashtags. Promo = promo_6 CUT at 22.8 s (Mack: "cut
+  promo 6 off between second 22 and 23 after i finish talking", no lag master, no end card), "use that everywhere except MG
+  ig". Media media.zernio.com/media/1796286196361_016643c80300edc4_yt5_promo6_cut.mp4 (scratch/v5promo). Scheduled Dec 3 MT:
+  MTG IG 9:52 TRIAL 6b112818b4d3d6b0eda427c7 (cover = title frame 1.0 s, yt5_cover_title.jpg); TikTok 10:05
+  6b11281b5ae01c46b01297c9 (cover 1000 ms); FB reel 10:12 6b11281e5ae01c46b01297d7; X 10:18 6b112820e07b93404110c642;
+  Short 10:26 6b112823e07b93404110c650 (title = video title; Mack sets related video). MG IG = HER file instead: W6
+  mackygolfs "4. check out turndogtribunal.com - i want to find the best glizz in the world. this one was NOT it. totally
+  free. .mp4" (id:Xjc4ura-3M8AAAAAAAAAEQ, added Dec 3 08:11Z), MG IG ONLY, 3:42pm TRIAL 6b1128265ae01c46b012980f, caption =
+  file name. No other #4 copies on TikTok/FB/X/Shorts. Other 5 drafts unused.
+- **PROMO RULE (Mack, Dec 3): "your promos are way too long. each one needs to be much simpler and focus on only one
+  concept." Promo reels must be short and simple, ONE concept each, no stitching multiple bits together.** This replaces the
+  20-40 s multi-bit montage guidance in 5b.
+- **Video 5 "double bogey golf" — promo drafts (cut Nov 30), see launch note above.** Source: /Youtube/5. double bogey golf/finished double bogey.mp4
   (id:4YNmOZ1SMOYAAAAAAAEHNQ, 2560x1440 30fps, 25:02). Six drafts (Mack asked for 6), each opens on her premise line
   "The goal today is just double bogey golf." (0:00-0:03, car, no shirt wipe) with a small DOUBLE (white) BOGEY (pink)
   GOLF line over her jacket on that piece only, and ends on the 2.5 s end card = thumb_A_9x16 (lime stripes; Mack hasn't
