@@ -11,6 +11,7 @@ commits. Don't copy rules into task prompts: prompts say "read RULES.md" so ther
 ---------------------------------------------------------------------------------------------------------------------
 
 ## 0. HOLDS / WHO POSTS WHAT (check first)
+- HOLD (Mack, Dec 4): no IG YouTube promos for the Dec 10 launch — see top of section 5b.
 - **NEW SYSTEM FROM MON NOV 9 2026 (Mack, Nov 6) — replaces the Oct 29 "Mack posts week 2+ herself" hold.** Claude posts on
   @mackygolfs and @mackthegolfer IG again, straight from her weekly folders, with NO approval step (Mack: "no"):
   section 5 (weekly videos) and section 5b (YouTube promos). Nothing posts on either IG account before Mon Nov 9 00:00 MT.
@@ -165,6 +166,8 @@ commits. Don't copy rules into task prompts: prompts say "read RULES.md" so ther
   file-name captions are posted as she wrote them; only an OnlyFans mention or a link stops a post — ask her.)
 
 ## 5b. YouTube Shorts (Mack, Oct 26) and YouTube promos (Mack, Nov 6)
+
+> **HOLD — NO INSTAGRAM YOUTUBE PROMOS for the next video launch (Thu Dec 10, 2026) (Mack, Dec 4):** "i'm not going to post any IG promo for youtube." Do NOT schedule any YouTube promo (#1/#2… promo files, Reviewer promo extras) on IG @mackygolfs or IG @mackthegolfer for the Dec 10 launch or the days after it, even if promo files appear in the Week folders. Other platforms (TikTok, FB, X, Shorts): ask Mack before scheduling promos. This overrides the launch-Thursday steps below until Mack says otherwise.
 - **Regular Shorts — existing system kept (Mack, Nov 6):** TWO a day from Nov 16 (Mack, Nov 15; see "SHORTS = 2 A DAY" in section 6), ~8:30–9:30am + ~5:30–6:30pm MT (varied), no approvals. The
   4:38am morning run keeps the next 3 days scheduled, picking: (1) week-1 @mackthegolfer reels already posted on IG but not yet
   on YouTube, then (2) week-N @mackthegolfer files as soon as they're registered, wipe ALWAYS cut (one CRF-17 encode; the
