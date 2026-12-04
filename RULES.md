@@ -621,3 +621,11 @@ commits. Don't copy rules into task prompts: prompts say "read RULES.md" so ther
   (longer: cut at a natural gap for the X copy only, or skip X that day and say so).
 - The 12:24pm clip page run schedules the newest Week folder's days from state/mackyyaps.json (status unused -> scheduled ->
   posted) and, from Friday on, warns Mack if next week's folder isn't there yet.
+
+## 12 Days of Macky Christmas stories (Dec 13–24, 2026)
+12 Days of Macky Christmas stories Dec 13–24 (Mack approved Dec 4): one story/day on all 5 IG + 2 FB pages, 6–9am; OnlyFans/Fansly promo in stories is an explicit exception Mack made to the never-mention-OnlyFans rule for these stories only.
+Images: scratchpad xmas/out/dayNN.jpg (Day 12 photo mirrored so it reads 12). Each Zernio post = 7 story entries (IG mackygolfs, mackthegolfer, moremackygolfs, mackyyaps, heyymackyyy; FB macky.golfs, Macky Yaps). Times MT:
+- D1 Dec 13 7:12 6b126dc12c9af432ecda503c | D2 Dec 14 6:41 6b126dcb2c9af432ecda506a | D3 Dec 15 8:23 6b126dcfe1adc51ee5054011
+- D4 Dec 16 7:37 6b126dd21c6ba272f90d4731 | D5 Dec 17 6:18 6b126ddae1adc51ee5054060 | D6 Dec 18 8:06 6b126ddd2c9af432ecda50f3
+- D7 Dec 19 7:54 6b126de1527bb1cf7ed3efd3 | D8 Dec 20 6:33 6b126de51c6ba272f90d47a4 | D9 Dec 21 8:47 6b126dec1c6ba272f90d47e0
+- D10 Dec 22 7:21 6b126df0fb55e5ae87e86d4b | D11 Dec 23 6:52 6b126df41c6ba272f90d47f6 | D12 Dec 24 8:14 6b126df80a2bff4728c2292e
