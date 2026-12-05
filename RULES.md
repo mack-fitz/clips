@@ -12,6 +12,10 @@ commits. Don't copy rules into task prompts: prompts say "read RULES.md" so ther
 
 ## 0. HOLDS / WHO POSTS WHAT (check first)
 - HOLD (Mack, Dec 4): no IG YouTube promos for the Dec 10 launch — see top of section 5b.
+- (Mack, Dec 4 night) IG @mackthegolfer is RESTRICTED while Meta reviews it (Zernio: token invalid / inactive since Dec 4 19:04Z).
+  Mack: "Leave as is, hopefully the account will be back soon." Leave its scheduled posts in place (they will fail); don't
+  delete or move them and don't tell her to log in/reconnect (she knows). When its health is OK again, reschedule its failed posts
+  into the next open slots (section 10) and remove this line.
 - **NEW SYSTEM FROM MON NOV 9 2026 (Mack, Nov 6) — replaces the Oct 29 "Mack posts week 2+ herself" hold.** Claude posts on
   @mackygolfs and @mackthegolfer IG again, straight from her weekly folders, with NO approval step (Mack: "no"):
   section 5 (weekly videos) and section 5b (YouTube promos). Nothing posts on either IG account before Mon Nov 9 00:00 MT.
